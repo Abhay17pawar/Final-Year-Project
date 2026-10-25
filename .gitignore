@@ -1,0 +1,46 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Downloaded and generated data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained models, checkpoints, and generated results
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+models/saved/*
+!models/saved/.gitkeep
+results/*
+!results/.gitkeep
+
+# Model and package artifacts
+*.h5
+*.keras
+*.pkl
+*.egg-info/
+dist/
+build/
